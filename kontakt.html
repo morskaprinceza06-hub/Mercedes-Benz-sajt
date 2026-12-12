@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes-Benz — Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="zaglavlje">
+        <h1>Mercedes-Benz</h1>
+        <p>Posaljite poruku ili upit</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Pocetna</a></li>
+                <li><a href="modeli.html">Modeli</a></li>
+                <li><a href="istorija.html">Istorija</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="sadrzaj">
+        <section class="sekcija">
+            <h2>Kontaktirajte nas</h2>
+            <p>Popunite formular ispod za dodatne informacije o modelima ili zakazivanje posete salonu.</p>
+
+            <div class="kontakt-kartica">
+                <form action="#" method="post">
+                    <div class="polje">
+                        <label for="ime">Ime i prezime</label>
+                        <input type="text" id="ime" name="ime" placeholder="Unesite ime i prezime" required>
+                    </div>
+
+                    <div class="polje">
+                        <label for="email">Email adresa</label>
+                        <input type="email" id="email" name="email" placeholder="primer@email.com" required>
+                    </div>
+
+                    <div class="polje">
+                        <label for="model">Zainteresovani ste za model</label>
+                        <select id="model" name="model">
+                            <option value="c-klasa">C-Klasa</option>
+                            <option value="e-klasa">E-Klasa</option>
+                            <option value="s-klasa">S-Klasa</option>
+                            <option value="g-klasa">G-Klasa</option>
+                        </select>
+                    </div>
+
+                    <div class="polje">
+                        <label for="poruka">Vasa poruka</label>
+                        <textarea id="poruka" name="poruka" rows="5" placeholder="Napisite vase pitanje..." required></textarea>
+                    </div>
+
+                    <input type="submit" value="Posalji poruku">
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer id="podnozje">
+        <p>Akademija Strukovnih Studija u Novom Sadu 2026</p>
+    </footer>
+
+</body>
+</html>
